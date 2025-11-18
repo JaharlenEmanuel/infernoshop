@@ -1,6 +1,5 @@
 {
     "version": 2,
-    "name": "infernoshop",
     "builds": [
         {
             "src": "package.json",
@@ -12,9 +11,12 @@
     ],
     "routes": [
         {
+            "src": "/assets/(.*)",
+            "dest": "/assets/$1"
+        },
+        {
             "src": "/(.*)",
             "dest": "/index.html"
         }
-    ],
-    "buildCommand": "npm run build"
+    ]
 }
